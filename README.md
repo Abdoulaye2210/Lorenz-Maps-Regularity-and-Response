@@ -10,9 +10,9 @@ The companion paper has its own repository, [Lorenz-Attractor-Certified-Statisti
 
 > Abdoulaye Thiam, **Certified Lyapunov exponent, mixing, and central limit theorem for a model of the Lorenz attractor**, preprint, 2026.
 
-![The map f_L and its invariant density](paper/overview.png)
+<p align="center"><img src="paper/overview.png" width="720" alt="The map f_L and its invariant density"></p>
 
-Figure 10.1 of the paper. Left: the map f_L, fitted to the quotient map of the Lorenz equations at rho = 28. Right: its invariant density h, and the histogram of 4·10⁶ crossings of the plane z = 27 by an orbit of the Lorenz equations, projected along the stable leaves.
+The curves of Figure 10.1 of the paper. (a) The map f_L, fitted to the quotient map of the Lorenz equations at rho = 28. (b) Its invariant density h, and the histogram of 4·10⁶ crossings of the plane z = 27 by an orbit of the Lorenz equations, projected along the stable leaves. The program `paper/overview.py` draws this picture.
 
 ## The paper in short
 
