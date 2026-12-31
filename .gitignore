@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# compiled programs
+*.o
+*.so
+adapted_mesh/crossings
+adapted_mesh/leafcoord
+adapted_mesh/lorenz_taylor
+flow/quotp
+flow/lstatsp
+splines/order_log_c
+
+# output that the programs write again
+adapted_mesh/figs/
+adapted_mesh/tables/
+
+# system files
+.DS_Store
+Thumbs.db
