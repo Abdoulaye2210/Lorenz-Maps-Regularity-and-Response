@@ -1,0 +1,16 @@
+\begin{table}[t]
+\caption{The observable $\phi(s)=s^2$ for $f_L$: $\mu(\phi)=0.097466031$, $\sigma^2(\phi)=0.054012483$, and the decay rate $r=0.60958$ of $\cL$ on even functions of integral zero (floating point). Rows one to four: the derivative $\mathrm d\sigma^2_\eps(\phi)/\mathrm d\eps$ at $\eps=0$ along the families (A) and (B) from the formula of Theorem~\refpart{thm:E}{(iii)}, on the adapted mesh and with cubic splines on $4096$ cells, from the complex step derivative of the discretised problem with splines, and from extrapolated central differences ($\delta=10^{-3}$). Last row: the size of the derivatives of the correlation functions $C_{\eps,n}(\phi,\phi)$ at $\eps=0$ relative to the bound of Theorem~\refpart{thm:E}{(ii)}.}\label{tab:var}
+\centering\small
+\begin{tabular}{lll}
+\toprule
+ & family (A) & family (B)\\
+\midrule
+formula, adapted mesh & $-3.3516934642$ & $-1.4462579536$\\
+formula, splines & $-3.3516934620$ & $-1.4462579534$\\
+complex step, splines & $-3.3516934620$ & $-1.4462579534$\\
+differences, splines & $-3.3516612$ & $-1.4462573$\\
+\midrule
+$\max_{n<60}|\partial_\eps C_{\eps,n}|/((n+1)r^n)$ & $0.575$ & $0.256$\\
+\bottomrule
+\end{tabular}
+\end{table}

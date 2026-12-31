@@ -1,0 +1,27 @@
+\begin{table}[ht]
+\caption{Derivatives at $\eps=0$ of the Lyapunov exponent $\lambda$ and of the flow exponent $\Lambda=\lambda/\bar r$ of $f_\eps$ along the families (A) and (B), computed with splines on uniform grids (floating point). The first five rows of each block give the formula of Theorem~\refpart{thm:E}{(i)}, with the functions $h^{[n]}$ computed by cubic or by quintic spline collocation on $N$ cells. Differences: extrapolated central differences $\widehat\Delta_\delta$, $\delta=10^{-3}$, of $\lambda(\eps)$ and $\Lambda(\eps)$, for $N=8192$.}\label{tab:derivsspl}
+\centering\small\setlength{\tabcolsep}{7pt}
+\begin{tabular}{@{}l S[table-format=1.8] S[table-format=-3.6] S[table-format=5.3] S[table-format=1.8] S[table-format=-3.6] S[table-format=5.3]@{}}
+\toprule
+ & \multicolumn{3}{c}{Lyapunov exponent} & \multicolumn{3}{c}{flow exponent}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+ & {$\lambda'$} & {$\lambda''$} & {$\lambda'''$} & {$\Lambda'$} & {$\Lambda''$} & {$\Lambda'''$}\\
+\midrule
+\multicolumn{7}{@{}l}{\emph{family (A)}}\\
+cubic, $N=8192$ & 1.31761950 & -121.946643 & 13052.04 & 1.20570315 & -134.033387 & 14438.45\\
+cubic, $N=16384$ & 1.31761950 & -121.946643 & 13051.95 & 1.20570315 & -134.033387 & 14438.37\\
+cubic, $N=32768$ & 1.31761950 & -121.946643 & 13051.93 & 1.20570315 & -134.033387 & 14438.35\\
+quintic, $N=16384$ & 1.31761950 & -121.946643 & 13051.94 & 1.20570315 & -134.033387 & 14438.35\\
+quintic, $N=32768$ & 1.31761950 & -121.946643 & 13051.92 & 1.20570315 & -134.033387 & 14438.34\\
+differences & 1.31761788 & -121.946067 & 13043.14 & 1.20570135 & -134.032799 & 14429.61\\
+\addlinespace
+\multicolumn{7}{@{}l}{\emph{family (B)}}\\
+cubic, $N=8192$ & 1.32557266 & -105.867009 & 7788.163 & 1.55998924 & -120.925126 & 9002.839\\
+cubic, $N=16384$ & 1.32557266 & -105.867009 & 7788.160 & 1.55998924 & -120.925126 & 9002.836\\
+cubic, $N=32768$ & 1.32557266 & -105.867009 & 7788.160 & 1.55998924 & -120.925126 & 9002.837\\
+quintic, $N=16384$ & 1.32557266 & -105.867009 & 7788.160 & 1.55998924 & -120.925126 & 9002.836\\
+quintic, $N=32768$ & 1.32557266 & -105.867009 & 7788.161 & 1.55998924 & -120.925126 & 9002.837\\
+differences & 1.32557245 & -105.867002 & 7788.158 & 1.55998899 & -120.925117 & 9002.828\\
+\bottomrule
+\end{tabular}
+\end{table}

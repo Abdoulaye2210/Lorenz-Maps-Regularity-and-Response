@@ -1,0 +1,13 @@
+\begin{table}[!ht]
+\caption{Certified values for $f_L$ from~\cite{A-Th26} and direct simulations of~\eqref{eq:lorenz} at $\rho=28$. Runge--Kutta: order four, step $5\cdot10^{-4}$, $3200$ batches of $2\cdot10^4$ returns in three independent runs. Taylor: order $12$, step $0.02$, the simulations of Table~\ref{tab:rho}. Mean and one standard error. The last column is the value of~\cite{A-Viswanath04} from periodic orbits, with its estimated error.}\label{tab:compare}
+\centering\footnotesize\setlength{\tabcolsep}{5.2pt}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+quantity & certified for $f_L$ & Runge--Kutta & Taylor & \cite{A-Viswanath04}\\
+\midrule
+mean return time & $[0.751073758,\,0.751073774]$ & $0.751078\pm0.000007$ & & \\
+largest exponent & $[0.90563248,\,0.90563263]$ & $0.905642\pm0.000021$ & $0.905629\pm0.000005$ & $0.905630\pm0.00005$\\
+mean of $z$ & $[23.5498960,\,23.5498968]$ & $23.54983\pm0.00013$ & $23.54992\pm0.00003$ & \\
+\bottomrule
+\end{tabular}
+\end{table}

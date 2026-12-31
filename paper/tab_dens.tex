@@ -1,0 +1,16 @@
+\begin{table}[t]
+\caption{The derivatives $h^{[n]}$ of the invariant density of $f_L$ along the families (A) and (B), computed on the mesh adapted to the orbit of $1$ (floating point). ``Change'': $L^1$ distance between the results for polynomials of degree $10$ with $60$ points of the orbit and of degree $12$ with $76$ points. ``Differences'': $L^1$ distance between $h^{[n]}$ and the central difference of order $n$ of $\eps\mapsto h_\eps$ with step $\delta=1.25\cdot10^{-4}$.}\label{tab:dens}
+\centering\small
+\begin{tabular}{@{}cllllll@{}}
+\toprule
+ & \multicolumn{3}{c}{family (A)} & \multicolumn{3}{c}{family (B)}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+$n$ & $\|h^{[n]}\|_{L^1}$ & change & differences & $\|h^{[n]}\|_{L^1}$ & change & differences\\
+\midrule
+1 & $5.22772802$ & $4.6\cdot10^{-15}$ & $1.0\cdot10^{-4}$ & $1.30006555$ & $4.2\cdot10^{-15}$ & $4.2\cdot10^{-5}$\\
+2 & $323.082310$ & $1.4\cdot10^{-11}$ & $1.6\cdot10^{-2}$ & $200.208031$ & $9.1\cdot10^{-13}$ & $2.3\cdot10^{-3}$\\
+3 & $39750.1883$ & $4.9\cdot10^{-7}$ & $3.9\cdot10^{2}$ & $16144.2409$ & $8.8\cdot10^{-9}$ & $2.2$\\
+4 & $1.48839\cdot10^{7}$ & $1.4\cdot10^{2}$ &  & $1.77736\cdot10^{6}$ & $1.2$ & \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,16 @@
+\begin{table}[ht]
+\caption{The derivatives $h^{[n]}$ of the invariant density of $f_L$ along the families (A) and (B), computed with cubic spline collocation on $N=16384$ cells (floating point). ``Change'': $L^1$ distance between the results for $N=8192$ and $N=16384$. ``Differences'': $L^1$ distance, for $N=8192$, between $h^{[n]}$ and the extrapolated central difference $\widehat\Delta^{[n]}_\delta=\frac13(4\Delta^{[n]}_{\delta/2}-\Delta^{[n]}_\delta)$ of order $n$ of $\eps\mapsto h_\eps$, with $\delta=10^{-3}$.}\label{tab:densspl}
+\centering\small\sisetup{table-align-exponent=false}
+\begin{tabular}{c S[table-format=1.5e1] S[table-format=1.1e-2] S[table-format=1.1e-1] S[table-format=1.5e1] S[table-format=1.1e-2] S[table-format=1.1e-1]}
+\toprule
+ & \multicolumn{3}{c}{family (A)} & \multicolumn{3}{c}{family (B)}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+$n$ & {$\|h^{[n]}\|_{L^1}$} & {change} & {differences} & {$\|h^{[n]}\|_{L^1}$} & {change} & {differences}\\
+\midrule
+1 & 5.22773 & 1.9e-10 & 1.1e-5 & 1.30007 & 5.5e-11 & 5.4e-7\\
+2 & 3.23082e2 & 3.4e-5 & 7.4e-2 & 2.00208e2 & 2.9e-6 & 3.9e-4\\
+3 & 3.97502e4 & 9.9 & 9.1e2 & 1.61442e4 & 2.6e-1 & 5.8\\
+4 & 1.473e7 & 2.8e6 & {} & 1.777e6 & 2.7e4 & {}\\
+\bottomrule
+\end{tabular}
+\end{table}

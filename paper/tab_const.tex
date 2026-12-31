@@ -1,0 +1,16 @@
+\begin{table}[ht]
+\caption{Constants of Section~\ref{sec:operator} for $f_L$. Column two: certified upper bounds for $C_k$ in Proposition~\ref{prop:LY}; for $k=1$ the entry is $C_1(\delta)$ with $\delta^\alpha=1/8$. Column three: certified upper bounds for the contraction factor, $\Theta+\vartheta_\delta$ for $k=1$ and $\Theta^k$ for $k\ge2$. Columns four and five: certified upper bounds for $\|h^{(k)}\|_{L^1}$, rounded up to four significant digits, from~\eqref{eq:hksep} and from~\eqref{eq:hkbound}; for $k=1$ both are $\Var(w)+\Var(h-w)$ from~\cite[Theorem~4.1]{A-Th26}. Column six: values computed on the mesh of Section~\ref{sec:disc} (floating point).}\label{tab:const}
+\centering\small
+\begin{tabular}{c S[table-format=5.2] S[table-format=1.5] S[table-format=1.3e1] S[table-format=1.3e2] S[table-format=3.4]}
+\toprule
+ & & & \multicolumn{2}{c}{bound for $\|h^{(k)}\|_{L^1}$} & \\
+\cmidrule(lr){4-5}
+$k$ & {$C_k$} & {factor} & {from~\eqref{eq:hksep}} & {from~\eqref{eq:hkbound}} & {computed}\\
+\midrule
+1 & 23.44 & 0.97509 & 2.332 & 2.332 & 2.3314\\
+2 & 4.81 & 0.94492 & 2.033e2 & 2.033e2 & 8.6567\\
+3 & 64.80 & 0.91852 & 1.003e4 & 1.617e5 & 42.0141\\
+4 & 2122.12 & 0.89287 & 7.555e5 & 3.203e9 & 280.0426\\
+\bottomrule
+\end{tabular}
+\end{table}

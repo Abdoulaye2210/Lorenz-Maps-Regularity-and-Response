@@ -1,0 +1,21 @@
+\begin{table}[ht]
+\caption{Error budget at $\rho=28$. Column two: effect on $\Lambda(28)$; column three: effect on the slope $\mathrm d\Lambda/\mathrm d\rho$ or on its comparison with the simulations.}\label{tab:budget}
+\centering\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+source & on $\Lambda(28)$ & on the slope\\
+\midrule
+statistical error of the simulations & $5.2\cdot10^{-6}$ & $7.4\cdot10^{-6}$ (secant)\\
+truncation error of the Taylor method & $<10^{-7}$ & $<10^{-7}$\\
+discretisation of $\cL$ (degree and mesh) & $10^{-15}$ & $<10^{-12}$\\
+least squares fit (degrees $27$, $31$, $35$) & $1.9\cdot10^{-8}$ & $3.2\cdot10^{-7}$\\
+interpolation in $\rho$ (formula against quartic) & & $4\cdot10^{-8}$\\
+interpolation in $\rho$ (formula against data near $28$) & & $7\cdot10^{-8}$\\
+certified enclosure for $f_L$ (width) & $1.5\cdot10^{-7}$ & \\
+curvature (tangent against secant) & & $2.6\cdot10^{-5}$, accounted for\\
+quotient map and foliation & not estimated & not estimated\\
+\midrule
+models minus simulations at $\rho=28$ & $(0.4\pm0.5)\cdot10^{-5}$ & $(-0.8\pm0.7)\cdot10^{-5}$ (secants)\\
+\bottomrule
+\end{tabular}
+\end{table}

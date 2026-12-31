@@ -1,0 +1,23 @@
+\begin{table}[t]
+\caption{Derivatives at $\eps=0$ of the Lyapunov exponent $\lambda$ and of the flow exponent $\Lambda=\lambda/\bar r$ of $f_\eps$ along the families (A) and (B) (floating point). Adapted mesh: the formula of Theorem~\refpart{thm:E}{(i)} with the functions $h^{[n]}$ of Table~\ref{tab:dens}. Splines: the same formula with cubic splines on $32768$ cells of equal length (Appendix~\ref{app:splines}). Differences: for $n=1$ and $n=2$, extrapolated central differences of $\lambda(\eps)$ and $\Lambda(\eps)$ with $\delta=2\cdot10^{-4}$ and $10^{-4}$; for $n=3$, the second difference of the first derivative with $\delta=4\cdot10^{-6}$; for $n=4$, the first difference of the third derivative with $\delta=10^{-6}$.}\label{tab:derivs}
+\centering\footnotesize
+\begin{tabular}{@{}clll@{\hspace{26pt}}lll@{}}
+\toprule
+ & \multicolumn{3}{c}{Lyapunov exponent, $\lambda^{(n)}(0)$} & \multicolumn{3}{c}{flow exponent, $\Lambda^{(n)}(0)$}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+$n$ & adapted mesh & splines & differences & adapted mesh & splines & differences\\
+\midrule
+\multicolumn{7}{@{}l}{\emph{family (A)}}\\
+1 & $1.31761950$ & $1.31761950$ & $1.31761949$ & $1.20570315$ & $1.20570315$ & $1.20570315$\\
+2 & $-121.946643$ & $-121.946643$ & $-121.946681$ & $-134.033387$ & $-134.033387$ & $-134.033424$\\
+3 & $13051.930$ & $13051.93$ & $13051.971$ & $14438.346$ & $14438.35$ & $14438.385$\\
+4 & $-2.7263\cdot10^{6}$ & $-2.71\cdot10^{6}$ & $-2.710\cdot10^{6}$ & $-3.0043\cdot10^{6}$ & $-2.99\cdot10^{6}$ & $-2.988\cdot10^{6}$\\
+\addlinespace
+\multicolumn{7}{@{}l}{\emph{family (B)}}\\
+1 & $1.32557266$ & $1.32557266$ & $1.32557266$ & $1.55998924$ & $1.55998924$ & $1.55998924$\\
+2 & $-105.867009$ & $-105.867009$ & $-105.867009$ & $-120.925126$ & $-120.925126$ & $-120.925126$\\
+3 & $7788.160$ & $7788.160$ & $7788.160$ & $9002.836$ & $9002.837$ & $9002.837$\\
+4 & $-7.7459\cdot10^{5}$ & $-7.75\cdot10^{5}$ & $-7.746\cdot10^{5}$ & $-9.0832\cdot10^{5}$ & $-9.09\cdot10^{5}$ & $-9.083\cdot10^{5}$\\
+\bottomrule
+\end{tabular}
+\end{table}
