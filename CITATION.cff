@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite the paper, and this repository if you use the programs or the data."
+title: "Regularity and response for Lorenz maps: programs and data"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Thiam
+    given-names: Abdoulaye
+    affiliation: "School of Mathematics and Natural Sciences, Allen University, Columbia, SC, USA"
+    email: athiam@allenuniversity.edu
+repository-code: "https://github.com/Abdoulaye2210/Lorenz-Maps-Regularity-and-Response"
+license: MIT
+keywords:
+  - "Lorenz map"
+  - "Lorenz attractor"
+  - "transfer operator"
+  - "invariant density"
+  - "linear response"
+  - "higher-order response"
+preferred-citation:
+  type: article
+  title: "Sharp regularity of invariant densities and higher-order response for expanding Lorenz maps"
+  authors:
+    - family-names: Thiam
+      given-names: Abdoulaye
+      affiliation: "School of Mathematics and Natural Sciences, Allen University, Columbia, SC, USA"
+      email: athiam@allenuniversity.edu
+  year: 2026
+  status: preprint
