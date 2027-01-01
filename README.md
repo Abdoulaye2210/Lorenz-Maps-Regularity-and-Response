@@ -2,7 +2,7 @@
 
 Programs and data for the paper
 
-> Abdoulaye Thiam, **Sharp regularity of invariant densities and higher-order response for expanding Lorenz maps**, preprint, 2026.
+> Abdoulaye Thiam, **Sharp regularity of invariant densities and higher-order response for expanding Lorenz maps**, preprint, 2026. The PDF (120 pages) is on [ResearchGate](https://www.researchgate.net/publication/420240823_Sharp_regularity_of_invariant_densities_and_higher-order_response_for_expanding_Lorenz_maps).
 
 Author: Abdoulaye Thiam, School of Mathematics and Natural Sciences, Allen University, Columbia, SC 29204, USA, athiam@allenuniversity.edu
 
@@ -40,7 +40,7 @@ The theorems (Sections 2 to 9 and Appendices B and C) do not depend on any compu
 | `data/simulation/` | Simulations with the Runge-Kutta method at rho = 27.5 and 28.5 (two runs of 1000 batches each); `rho28/` holds the 3200 batches at rho = 28 with step 5e-4 and the run of 1000 batches with step 1e-3 |
 | `data/simulation_taylor/` | Simulations with the Taylor method at five values of rho (Table 10.5): one file for each rho, one row for each batch of 15000 time units, columns: largest Lyapunov exponent, mean of z |
 | `data/density/` | `w_1048576.bin`: the piecewise linear density of f_L on 2^20 cells from the companion paper (1048577 little-endian doubles, nodes -1 to 1); `certified.json`: its certified error bounds and the certified constants quoted in Section 10.1 and Appendix D |
-| `paper/` | The figures of the paper (`figs/`, one PDF file for each panel), its tables (`tab_*.tex`) and the numbers used in the text (`nums*.tex`), as written by the programs. The manuscript itself is not included. |
+| `paper/` | The figures of the paper (`figs/`, one PDF file for each panel), its tables (`tab_*.tex`) and the numbers used in the text (`nums*.tex`), as written by the programs. The manuscript itself is not included; its PDF is on [ResearchGate](https://www.researchgate.net/publication/420240823_Sharp_regularity_of_invariant_densities_and_higher-order_response_for_expanding_Lorenz_maps). |
 
 ## Figures and tables
 
@@ -136,7 +136,8 @@ Please cite the paper, and this repository if you use the programs or the data.
   author = {Thiam, Abdoulaye},
   title  = {Sharp regularity of invariant densities and higher-order response for expanding {L}orenz maps},
   year   = {2026},
-  note   = {Preprint}
+  note   = {Preprint},
+  url    = {https://www.researchgate.net/publication/420240823}
 }
 
 @misc{Thiam2026RegularityCode,
