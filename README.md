@@ -149,4 +149,6 @@ Please cite the paper, and this repository if you use the programs or the data.
 
 ## Licence
 
-The programs are under the MIT License (see `LICENSE`). The data files are under the [Creative Commons Attribution 4.0 International licence](https://creativecommons.org/licenses/by/4.0/). The figures and tables in `paper/` belong to the paper and are not covered by these licences.
+Copyright (c) 2026 Abdoulaye Thiam.
+
+Everything in this repository (programs, data, tables, figures and text) is licensed under the [Creative Commons Attribution 4.0 International licence](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0), see `LICENSE`. You may copy, change and share it, also commercially, if you name the author, link to the licence and say what you changed.
