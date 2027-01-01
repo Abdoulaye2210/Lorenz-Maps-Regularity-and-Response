@@ -8,11 +8,15 @@ Author: Abdoulaye Thiam, School of Mathematics and Natural Sciences, Allen Unive
 
 The companion paper has its own repository, [Lorenz-Attractor-Certified-Statistics](https://github.com/Abdoulaye2210/Lorenz-Attractor-Certified-Statistics):
 
-> Abdoulaye Thiam, **Certified Lyapunov exponent, mixing, and central limit theorem for a model of the Lorenz attractor**, preprint, 2026.
+> Abdoulaye Thiam, **Certified Lyapunov exponent, mixing, and central limit theorem for a model of the Lorenz attractor**, preprint, 2026. The PDF (72 pages) is on [ResearchGate](https://www.researchgate.net/publication/420168792_Certified_Lyapunov_exponent_mixing_and_central_limit_theorem_for_a_model_of_the_Lorenz_attractor).
 
 <p align="center"><img src="paper/overview.png" width="720" alt="The map f_L and its invariant density"></p>
 
 The curves of Figure 10.1 of the paper. (a) The map f_L, fitted to the quotient map of the Lorenz equations at rho = 28. (b) Its invariant density h, and the histogram of 4·10⁶ crossings of the plane z = 27 by an orbit of the Lorenz equations, projected along the stable leaves. The program `paper/overview.py` draws this picture.
+
+## Abstract of the paper
+
+We determine how smooth the invariant density of an expanding Lorenz map is, and how smoothly it depends on the map. Near its discontinuity the map behaves like a power with exponent less than one, as the quotient maps of geometric Lorenz flows do, so its derivative blows up. The weight of the transfer operator vanishes there, so the ends of the branches create weak singularities of the density and no jumps. We prove that the density has exactly as many integrable derivatives as the reciprocal of the exponent, fractions included, and find its sharp Hölder and Besov regularity. The obstruction is a family of one-sided singularities carried along the orbits of the endpoints, with explicit, exponentially decaying amplitudes. As an integrable function, the density is differentiable in the parameter under every smooth perturbation of a mixing map in this class, even when the images of the endpoints move or the exponent changes, and we give a formula for its derivative. For maps of bounded derivative, moving these images destroys differentiability in general. The density has Taylor expansions in the parameter of every order below the reciprocal, which is also the exponent of the remainder, up to a logarithm. This is optimal when an endpoint orbit moves and the reciprocal is not an integer, and the logarithm cannot be omitted in general. The Lyapunov exponent and averages of bounded observables have expansions of the same order, and the variance in the central limit theorem is differentiable. We test the theorems on the explicit map of the companion paper, which reproduces the quotient map of the Lorenz equations and whose Lyapunov exponent and other statistics are enclosed there with proved error bounds. For this map the expansion has order four. The predicted dependence of the largest Lyapunov exponent on the Rayleigh number, to first and second order, agrees with long simulations.
 
 ## The paper in short
 
