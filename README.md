@@ -12,7 +12,7 @@ The companion paper has its own repository, [Lorenz-Attractor-Certified-Statisti
 
 <p align="center"><img src="paper/overview.png" width="720" alt="The map f_L and its invariant density"></p>
 
-The curves of Figure 10.1 of the paper. (a) The map f_L, fitted to the quotient map of the Lorenz equations at rho = 28. (b) Its invariant density h, and the histogram of 4·10⁶ crossings of the plane z = 27 by an orbit of the Lorenz equations, projected along the stable leaves. The program `paper/overview.py` draws this picture.
+The curves of Figure 10.1 of the paper. (a) The map $`f_L`$, fitted to the quotient map of the Lorenz equations at $`\rho = 28`$. (b) Its invariant density $`h`$, and the histogram of $`4\cdot 10^{6}`$ crossings of the plane $`z = 27`$ by an orbit of the Lorenz equations, projected along the stable leaves. The program `paper/overview.py` draws this picture.
 
 ## Abstract of the paper
 
@@ -20,11 +20,11 @@ We determine how smooth the invariant density of an expanding Lorenz map is, and
 
 ## The paper in short
 
-The invariant density of an expanding Lorenz map has exactly as many integrable derivatives as the reciprocal 1/alpha of the exponent of the map at its discontinuity, fractions included. Along a smooth family of mixing maps the density and the Lyapunov exponent have Taylor expansions in the parameter of every order below 1/alpha, even when the images of the endpoints move or the exponent changes. The theorems are tested on the explicit map f_L, for which the expansion has order four.
+The invariant density of an expanding Lorenz map has exactly as many integrable derivatives as the reciprocal $`1/\alpha`$ of the exponent of the map at its discontinuity, fractions included. Along a smooth family of mixing maps the density and the Lyapunov exponent have Taylor expansions in the parameter of every order below $`1/\alpha`$, even when the images of the endpoints move or the exponent changes. The theorems are tested on the explicit map $`f_L`$, for which the expansion has order four.
 
 The theorems (Sections 2 to 9 and Appendices B and C) do not depend on any computation. This repository contains what is used for the numerical part, Section 10 and Appendices D, E and F. Three kinds of numbers appear there, and only the first kind is proved:
 
-1. Certified bounds (interval arithmetic): the constants of Table D.1, the bound Theta = g(1), the enclosure of G'(0), and the bounds quoted from the companion paper.
+1. Certified bounds (interval arithmetic): the constants of Table D.1, the bound $`\Theta = g(1)`$, the enclosure of $`G'(0)`$, and the bounds quoted from the companion paper.
 2. Floating point solutions of discretised problems: all derivatives in the parameter, the correlations and the variance.
 3. Monte Carlo estimates from simulations of the Lorenz flow.
 
@@ -34,12 +34,12 @@ The theorems (Sections 2 to 9 and Appendices B and C) do not depend on any compu
 |---|---|
 | `adapted_mesh/` | The programs behind Section 10 and most of Appendix E: solver on the mesh adapted to the orbit of 1, data, figures, tables |
 | `splines/`, `splines_results/` | The older programs with splines on uniform grids and with interval arithmetic, and their saved results (Appendix D, Appendix E.1, Tables E.1 and E.2) |
-| `model/` | `model.json`: Chebyshev coefficients of the map f_L, the roof r_L and the observable Z_L (Table F.1); `model_np.py`: evaluation of these functions |
+| `model/` | `model.json`: Chebyshev coefficients of the map $`f_L`$, the roof $`r_L`$ and the observable $`Z_L`$ (Table F.1); `model_np.py`: evaluation of these functions |
 | `flow/` | C programs for the Lorenz equations: `quotp.c` (quotient map at a given Rayleigh number), `lstatsp.c` (simulations with the Runge-Kutta method), `leafp.h` (shared code), `grid.txt` (the 1401 points s at which the quotient map is computed) |
-| `data/quotient/` | Quotient maps at rho = 27.5, 27.75, 28, 28.25, 28.5 (`q_*`, `q8_*`) and at 27.98, 27.99, 28.01, 28.02 (`qd_*`), output of `quotp`, with the logs that record the first crossing of the unstable manifold; `test_points_28.txt`: 400 further points at rho = 28 |
-| `data/simulation/` | Simulations with the Runge-Kutta method at rho = 27.5 and 28.5 (two runs of 1000 batches each); `rho28/` holds the 3200 batches at rho = 28 with step 5e-4 and the run of 1000 batches with step 1e-3 |
-| `data/simulation_taylor/` | Simulations with the Taylor method at five values of rho (Table 10.5): one file for each rho, one row for each batch of 15000 time units, columns: largest Lyapunov exponent, mean of z |
-| `data/density/` | `w_1048576.bin`: the piecewise linear density of f_L on 2^20 cells from the companion paper (1048577 little-endian doubles, nodes -1 to 1); `certified.json`: its certified error bounds and the certified constants quoted in Section 10.1 and Appendix D |
+| `data/quotient/` | Quotient maps at $`\rho`$ = 27.5, 27.75, 28, 28.25, 28.5 (`q_*`, `q8_*`) and at 27.98, 27.99, 28.01, 28.02 (`qd_*`), output of `quotp`, with the logs that record the first crossing of the unstable manifold; `test_points_28.txt`: 400 further points at $`\rho = 28`$ |
+| `data/simulation/` | Simulations with the Runge-Kutta method at $`\rho = 27.5`$ and 28.5 (two runs of 1000 batches each); `rho28/` holds the 3200 batches at $`\rho = 28`$ with step $`5\cdot 10^{-4}`$ and the run of 1000 batches with step $`10^{-3}`$ |
+| `data/simulation_taylor/` | Simulations with the Taylor method at five values of $`\rho`$ (Table 10.5): one file for each $`\rho`$, one row for each batch of 15000 time units, columns: largest Lyapunov exponent, mean of $`z`$ |
+| `data/density/` | `w_1048576.bin`: the piecewise linear density of $`f_L`$ on $`2^{20}`$ cells from the companion paper (1048577 little-endian doubles, nodes -1 to 1); `certified.json`: its certified error bounds and the certified constants quoted in Section 10.1 and Appendix D |
 | `paper/` | The figures of the paper (`figs/`, one PDF file for each panel), its tables (`tab_*.tex`) and the numbers used in the text (`nums*.tex`), as written by the programs. The manuscript itself is not included; its PDF is on [ResearchGate](https://www.researchgate.net/publication/420240823_Sharp_regularity_of_invariant_densities_and_higher-order_response_for_expanding_Lorenz_maps). |
 
 ## Figures and tables
@@ -92,8 +92,8 @@ python3 check_figures.py
 python3 check_formulas.py
 ```
 
-1. `orbitmesh.py`: the solver of Section 10.2. The mesh contains the points of the orbit of 1 and is graded towards them; the unknowns are all mixed derivatives in eps and y of total order at most four. A small C kernel is compiled at the first call (gcc is needed).
-2. `flmodel.py`: the model map f_L, the families (A) and (B), averages and their derivatives, L^1 norms. `rho_family.py`: the models at five Rayleigh numbers and the family that interpolates them. `first_order.py`: distribution functions for exponents alpha >= 1/2 (Table E.4). `remainder_size.py`, `periodic_case.py`: the size of the remainder and the coefficients (10.3) and (10.4).
+1. `orbitmesh.py`: the solver of Section 10.2. The mesh contains the points of the orbit of 1 and is graded towards them; the unknowns are all mixed derivatives in $`\varepsilon`$ and $`y`$ of total order at most four. A small C kernel is compiled at the first call (gcc is needed).
+2. `flmodel.py`: the model map $`f_L`$, the families (A) and (B), averages and their derivatives, $`L^1`$ norms. `rho_family.py`: the models at five Rayleigh numbers and the family that interpolates them. `first_order.py`: distribution functions for exponents $`\alpha \ge 1/2`$ (Table E.4). `remainder_size.py`, `periodic_case.py`: the size of the remainder and the coefficients (10.3) and (10.4).
 3. `compute_data.py`: computes the files in `data/`. `python3 compute_data.py` computes all parts except the two long ones; `python3 compute_data.py base taylor` computes only the parts named. The part `lamfour` (Figure 10.9) takes about two hours on one core. The part `hist` (Figure 10.1(b)) needs the programs `crossings` and `leafcoord`.
 4. `simulations.py`: means and standard errors of the simulations and the comparison with the models (Tables 10.5 and 10.6).
 5. `make_figures.py` with `plotstyle.py`: all figures of the paper, written to `adapted_mesh/figs/` (LaTeX is needed for the labels). `make_tables.py`: the tables, written to `adapted_mesh/tables/`.
@@ -101,14 +101,14 @@ python3 check_formulas.py
 7. `check_figures.py`: compares every plotted curve and point with the tables and with computations that do not use the solver (about three minutes).
 8. `check_formulas.py`: symbolic and numerical tests of formulas in the proofs. They are a check against misprints; no proof uses them.
 9. `check_numbers.py PAPER.tex`: compares the numbers quoted in the text of the paper with the data. It needs the LaTeX source of the paper.
-10. `lorenz_taylor.c`: the Lorenz equations and their linearisation, Taylor method of order 12 (usage: `lorenz_taylor RHO BATCHES TIME SEED`). `crossings.c`: crossings of the plane z = 27. `leafcoord.c`: the leaf coordinate of points of this plane. `leaves.txt`: the stable leaves of Figure F.1.
+10. `lorenz_taylor.c`: the Lorenz equations and their linearisation, Taylor method of order 12 (usage: `lorenz_taylor RHO BATCHES TIME SEED`). `crossings.c`: crossings of the plane $`z = 27`$. `leafcoord.c`: the leaf coordinate of points of this plane. `leaves.txt`: the stable leaves of Figure F.1.
 
 ### splines
 
 These programs were used for an earlier version of the numerical section. The paper keeps their results as an independent check in Appendix E.1, and the certified constants of Table D.1 come from here. `run_all.sh` runs them in the right order (about half an hour on two cores).
 
-1. `check_constants.py`: certified bounds for the constants of Proposition 3.4 and for the norms of h^(k), k = 2, 3, 4, in ball arithmetic (python-flint), and the certified enclosure of the constant kappa of Section 10.3; `table_constants.py` writes them into Table D.1. `constants.py`, `constants_sep.py`: an earlier program for the same constants with the interval arithmetic of mpmath, which gives larger bounds (Appendix D quotes them). `certify_theta.py`: certified check that sup g = g(1). `endpoint.py`: the constant kappa in floating point.
-2. `lorenzmap.py`, `lorenzmap2.py`, `colloc5.py`: collocation with piecewise linear functions, cubic and quintic splines. `exact_ops.py`: exact parameter derivatives of the discretised operator. `resp3_common.py`: the map f_L and the families (A) and (B).
+1. `check_constants.py`: certified bounds for the constants of Proposition 3.4 and for the norms of $`h^{(k)}`$, $`k = 2, 3, 4`$, in ball arithmetic (python-flint), and the certified enclosure of the constant $`\kappa`$ of Section 10.3; `table_constants.py` writes them into Table D.1. `constants.py`, `constants_sep.py`: an earlier program for the same constants with the interval arithmetic of mpmath, which gives larger bounds (Appendix D quotes them). `certify_theta.py`: certified check that $`\sup\,g = g(1)`$. `endpoint.py`: the constant $`\kappa`$ in floating point.
+2. `lorenzmap.py`, `lorenzmap2.py`, `colloc5.py`: collocation with piecewise linear functions, cubic and quintic splines. `exact_ops.py`: exact parameter derivatives of the discretised operator. `resp3_common.py`: the map $`f_L`$ and the families (A) and (B).
 3. `exact_resp.py`: response to fourth order (Tables E.1 and E.2). `resp3.py`: differences, and the response of order three with differenced operators. `resp2.py`: piecewise linear collocation. `endpoint_derivs.py`, `cusps.py`, `taylor_rem.py`, `local_structure.py`, `stepsize.py`, `stepsize_refine.py`, `corr3.py`, `gap.py`, `h4norm.py`, `orbit_speed.py`, `alpha_exp.py`: the same quantities as in Section 10 and Appendix E on uniform grids. `order_log.c`, `order_log.py`: the size of the remainder with the distribution function. `compare_adapted.py`: the third derivative of the density with cubic and quintic splines against the adapted mesh.
 4. `rho3.py`, `rho_exact.py`, `rho_velocity.py`, `rho_models.py`, `extras.py`: the dependence on the Rayleigh number and the sensitivity to the degree of the fit. `simstats.py`: the simulations with the Runge-Kutta method.
 
@@ -121,7 +121,7 @@ gcc -O3 -march=native -o lstatsp lstatsp.c -lm
 ./lstatsp STEP BATCHES RETURNS_PER_BATCH SEED RHO > sim.txt
 ```
 
-The quotient maps at rho = 27.5 and 28.5 were computed with NRET = 8, those at 27.75, 28 and 28.25 with NRET = 5, and those at 27.98, 27.99, 28.01 and 28.02 with NRET = 4. The Runge-Kutta simulations used 20000 returns per batch; each batch line gives the mean return time, the largest Lyapunov exponent and the time average of z.
+The quotient maps at $`\rho = 27.5`$ and 28.5 were computed with NRET = 8, those at 27.75, 28 and 28.25 with NRET = 5, and those at 27.98, 27.99, 28.01 and 28.02 with NRET = 4. The Runge-Kutta simulations used 20000 returns per batch; each batch line gives the mean return time, the largest Lyapunov exponent and the time average of $`z`$.
 
 ## Software
 
@@ -134,7 +134,8 @@ Please cite the paper, and this repository if you use the programs or the data.
 ```bibtex
 @misc{Thiam2026Regularity,
   author = {Thiam, Abdoulaye},
-  title  = {Sharp regularity of invariant densities and higher-order response for expanding {L}orenz maps},
+  title  = {Sharp regularity of invariant densities and higher-order response for expanding
+            {L}orenz maps},
   year   = {2026},
   note   = {Preprint},
   url    = {https://www.researchgate.net/publication/420240823}
